@@ -1,0 +1,76 @@
+[Home](/digitalservicebund/terraform-modules/wiki/Home)
+
+## Terraform Modules
+
+<ul>
+  <li>
+    <details>
+      <summary><a href="/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation"><b>stackit-identity-federation</b></a></summary>
+      <ul>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation#usage">Usage</a></li>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation#attributes">Attributes</a></li>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation#changelog">Changelog</a>
+          <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation#v100-2026-08-19">v1.0.0 (2026-08-19)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage"><b>stackit-object-storage</b></a></summary>
+      <ul>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#usage">Usage</a></li>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#attributes">Attributes</a></li>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#changelog">Changelog</a>
+          <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v100-2026-08-19">v1.0.0 (2026-08-19)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db"><b>stackit-postgres-db</b></a></summary>
+      <ul>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#usage">Usage</a></li>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#attributes">Attributes</a></li>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#changelog">Changelog</a>
+          <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v100-2026-08-19">v1.0.0 (2026-08-19)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary><a href="/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager"><b>stackit-secrets-manager</b></a></summary>
+      <ul>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager#usage">Usage</a></li>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager#attributes">Attributes</a></li>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager#changelog">Changelog</a>
+          <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager#v100-2026-08-19">v1.0.0 (2026-08-19)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket"><b>stackit-state-bucket</b></a></summary>
+      <ul>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#usage">Usage</a></li>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#attributes">Attributes</a></li>
+        <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#changelog">Changelog</a>
+          <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v100-2026-08-19">v1.0.0 (2026-08-19)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+</ul>
