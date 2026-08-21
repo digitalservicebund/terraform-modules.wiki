@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_identity_federation" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-identity-federation/v1.0.0"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-identity-federation/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -34,6 +34,7 @@ No modules.
 
 | Name | Type |
 |------|------|
+| [stackit_authorization_organization_custom_role.this](https://registry.terraform.io/providers/stackitcloud/stackit/latest/docs/resources/authorization_organization_custom_role) | resource |
 | [stackit_authorization_project_role_assignment.this](https://registry.terraform.io/providers/stackitcloud/stackit/latest/docs/resources/authorization_project_role_assignment) | resource |
 | [stackit_service_account.this](https://registry.terraform.io/providers/stackitcloud/stackit/latest/docs/resources/service_account) | resource |
 | [stackit_service_account_federated_identity_provider.github_actions](https://registry.terraform.io/providers/stackitcloud/stackit/latest/docs/resources/service_account_federated_identity_provider) | resource |
@@ -43,24 +44,34 @@ No modules.
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
 | <a name="input_additional_assertions"></a> [additional\_assertions](#input\_additional\_assertions) | Additional assertions that are appended (combined with AND) to the "aud" and "sub" assertions of every federated identity provider, e.g. to further restrict access by "repository\_owner" or "workflow\_ref". | <pre>list(object({<br/>    item     = string<br/>    operator = string<br/>    value    = string<br/>  }))</pre> | `[]` | no |
+| <a name="input_custom_role_description"></a> [custom\_role\_description](#input\_custom\_role\_description) | Description of the custom role created from var.permissions. Defaults to a generated description mentioning the service account name. | `string` | `null` | no |
 | <a name="input_federation_name_prefix"></a> [federation\_name\_prefix](#input\_federation\_name\_prefix) | Prefix used to build the name of the federated identity providers created for each entry in github\_subjects. | `string` | `"github-actions"` | no |
 | <a name="input_github_repository"></a> [github\_repository](#input\_github\_repository) | The GitHub repository the service account should be usable from, in the form "org/repo", e.g. "digitalservicebund/terraform-modules". Also accepts the immutable subject format "org@org-id/repo@repo-id" used by repositories created after July 15, 2026 (or opted in to immutable subject claims), e.g. "digitalservicebund@123456/terraform-modules@456789". An optional leading "repo:" prefix is also accepted and won't be duplicated. | `string` | n/a | yes |
 | <a name="input_github_subjects"></a> [github\_subjects](#input\_github\_subjects) | List of GitHub Actions OIDC token subject claim suffixes that are allowed to use the service account. Supported formats: "ref:refs/heads/<branch>", "ref:refs/tags/<tag>", "environment:<environment>" and "pull\_request". A separate, narrowly scoped federated identity provider is created for each entry. | `list(string)` | <pre>[<br/>  "ref:refs/heads/main"<br/>]</pre> | no |
 | <a name="input_issuer"></a> [issuer](#input\_issuer) | The OIDC issuer URL of the identity provider. Defaults to GitHub's public OIDC issuer, override for GitHub Enterprise Server. | `string` | `"https://token.actions.githubusercontent.com"` | no |
 | <a name="input_name"></a> [name](#input\_name) | Name of the service account | `string` | n/a | yes |
+| <a name="input_permissions"></a> [permissions](#input\_permissions) | Permissions, e.g. ["iam.subject.get"], that are bundled into a custom role created by this module and assigned to the service account. Preferred over var.roles, because it allows granting least privilege. Can be combined with var.roles. | `list(string)` | `[]` | no |
 | <a name="input_project_id"></a> [project\_id](#input\_project\_id) | ID of the STACKIT project that the service account is created in | `string` | n/a | yes |
 | <a name="input_resource_id"></a> [resource\_id](#input\_resource\_id) | The resource (project, folder or organization) ID the roles are assigned on. Defaults to var.project\_id. | `string` | `null` | no |
-| <a name="input_roles"></a> [roles](#input\_roles) | Roles to assign to the service account, e.g. ["editor"]. Custom roles are supported as well. Available roles (including custom ones) for a resource can be queried using stackit-cli: `stackit curl https://authorization.api.stackit.cloud/v2/<resourceType>/<resourceId>/roles`, e.g. `stackit curl https://authorization.api.stackit.cloud/v2/project/<project_id>/roles`. | `list(string)` | n/a | yes |
+| <a name="input_roles"></a> [roles](#input\_roles) | Existing roles to assign to the service account, e.g. ["editor"]. Custom roles are supported as well. Can be combined with var.permissions. Available roles (including custom ones) for a resource can be queried using stackit-cli: `stackit curl https://authorization.api.stackit.cloud/v2/<resourceType>/<resourceId>/roles`, e.g. `stackit curl https://authorization.api.stackit.cloud/v2/project/<project_id>/roles`. | `list(string)` | `[]` | no |
 
 ## Outputs
 
 | Name | Description |
 |------|-------------|
+| <a name="output_custom_role_name"></a> [custom\_role\_name](#output\_custom\_role\_name) | Name of the custom role created from var.permissions, null if no permissions were supplied |
 | <a name="output_service_account_email"></a> [service\_account\_email](#output\_service\_account\_email) | Email of the created service account |
 
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2026-08-21)
+
+- :twisted_rightwards_arrows:**[PR #109](https://github.com/digitalservicebund/terraform-modules/pull/109)** - feat(permissions): introduce custom role creation for least privilege access PL-241
+- feat(permissions): introduce custom role creation for least privilege access PL-241<br><br>Second attempt, because release action has not been triggered in #107
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#109 -->
 
 ## `v1.0.0` (2026-08-19)
 

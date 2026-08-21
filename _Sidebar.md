@@ -11,6 +11,7 @@
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation#attributes">Attributes</a></li>
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation#changelog">Changelog</a>
           <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation#v110-2026-08-21">v1.1.0 (2026-08-21)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation#v100-2026-08-19">v1.0.0 (2026-08-19)</a></li>
           </ul>
         </li>
