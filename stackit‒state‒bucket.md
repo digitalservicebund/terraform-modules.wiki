@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_state_bucket" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-state-bucket/v1.0.0"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-state-bucket/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -26,7 +26,7 @@ module "stackit_state_bucket" {
 
 | Name | Version |
 |------|---------|
-| <a name="provider_null"></a> [null](#provider\_null) | 3.3.0 |
+| <a name="provider_null"></a> [null](#provider\_null) | 3.3.1 |
 
 ## Modules
 
@@ -67,6 +67,13 @@ module "stackit_state_bucket" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2026-08-25)
+
+- :twisted_rightwards_arrows:**[PR #114](https://github.com/digitalservicebund/terraform-modules/pull/114)** - chore(deps): bump hashicorp/null in /stackit-state-bucket
+- chore(deps): bump hashicorp/null in /stackit-state-bucket<br><br>Bumps [hashicorp/null](https://github.com/hashicorp/terraform-provider-null) in `/stackit-state-bucket` from 3.3.0 to 3.3.1.<br><br><br>Updates `hashicorp/null` from 3.3.0 to 3.3.1<br>- [Release notes](https://github.com/hashicorp/terraform-provider-null/releases)<br>- [Changelog](https://github.com/hashicorp/terraform-provider-null/blob/main/CHANGELOG.md)<br>- [Commits](https://github.com/hashicorp/terraform-provider-null/compare/v3.3.0...v3.3.1)<br><br>---<br>updated-dependencies:<br>- dependency-name: hashicorp/null<br>  dependency-version: 3.3.1<br>  dependency-type: direct:production<br>  update-type: version-update:semver-patch<br>  dependency-group: terraform<br>...<br><br>Signed-off-by: dependabot[bot] <support@github.com>
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#114 -->
 
 ## `v1.0.0` (2026-08-19)
 
