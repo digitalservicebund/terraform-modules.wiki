@@ -27,6 +27,7 @@
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#attributes">Attributes</a></li>
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#changelog">Changelog</a>
           <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v102-2026-08-25">v1.0.2 (2026-08-25)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v101-2026-08-25">v1.0.1 (2026-08-25)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v100-2026-08-19">v1.0.0 (2026-08-19)</a></li>
           </ul>
@@ -72,6 +73,7 @@
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#attributes">Attributes</a></li>
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#changelog">Changelog</a>
           <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v103-2026-08-25">v1.0.3 (2026-08-25)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v102-2026-08-25">v1.0.2 (2026-08-25)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v101-2026-08-25">v1.0.1 (2026-08-25)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v100-2026-08-19">v1.0.0 (2026-08-19)</a></li>
