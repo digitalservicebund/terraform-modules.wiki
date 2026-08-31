@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_state_bucket" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-state-bucket/v1.0.4"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-state-bucket/v1.0.5"
 
   # See inputs below for additional required parameters
 }
@@ -32,7 +32,7 @@ module "stackit_state_bucket" {
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_object_storage"></a> [object\_storage](#module\_object\_storage) | ../stackit-object-storage | n/a |
+| <a name="module_object_storage"></a> [object\_storage](#module\_object\_storage) | github.com/digitalservicebund/terraform-modules | stackit-object-storage/v1.0.3 |
 
 ## Resources
 
@@ -67,6 +67,13 @@ module "stackit_state_bucket" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.5` (2026-08-31)
+
+- :twisted_rightwards_arrows:**[PR #116](https://github.com/digitalservicebund/terraform-modules/pull/116)** - ci(pipeline): remove skip_ci from terraform README update commit message
+- chore(stackit-state-bucket): adjust spacing in module source block for consistency
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#116 -->
 
 ## `v1.0.4` (2026-08-25)
 
