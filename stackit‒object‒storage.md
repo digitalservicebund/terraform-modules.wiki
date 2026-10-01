@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_object_storage" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.0.5"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.0.6"
 
   # See inputs below for additional required parameters
 }
@@ -28,7 +28,7 @@ module "stackit_object_storage" {
 | Name | Version |
 |------|---------|
 | <a name="provider_aws"></a> [aws](#provider\_aws) | 6.63.0 |
-| <a name="provider_local"></a> [local](#provider\_local) | 2.9.0 |
+| <a name="provider_local"></a> [local](#provider\_local) | 2.9.1 |
 | <a name="provider_stackit"></a> [stackit](#provider\_stackit) | 0.114.0 |
 | <a name="provider_vault"></a> [vault](#provider\_vault) | 5.11.0 |
 
@@ -85,6 +85,13 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.6` (2026-10-01)
+
+- :twisted_rightwards_arrows:**[PR #122](https://github.com/digitalservicebund/terraform-modules/pull/122)** - chore(deps): bump hashicorp/local in /stackit-object-storage
+- chore(deps): bump hashicorp/local in /stackit-object-storage<br><br>Bumps [hashicorp/local](https://github.com/hashicorp/terraform-provider-local) in `/stackit-object-storage` from 2.9.0 to 2.9.1.<br><br><br>Updates `hashicorp/local` from 2.9.0 to 2.9.1<br>- [Release notes](https://github.com/hashicorp/terraform-provider-local/releases)<br>- [Changelog](https://github.com/hashicorp/terraform-provider-local/blob/main/CHANGELOG.md)<br>- [Commits](https://github.com/hashicorp/terraform-provider-local/compare/v2.9.0...v2.9.1)<br><br>Updates `hashicorp/local` from 2.9.0 to 2.9.1<br>- [Release notes](https://github.com/hashicorp/terraform-provider-local/releases)<br>- [Changelog](https://github.com/hashicorp/terraform-provider-local/blob/main/CHANGELOG.md)<br>- [Commits](https://github.com/hashicorp/terraform-provider-local/compare/v2.9.0...v2.9.1)<br><br>---<br>updated-dependencies:<br>- dependency-name: hashicorp/local<br>  dependency-version: 2.9.1<br>  dependency-type: direct:production<br>  update-type: version-update:semver-patch<br>  dependency-group: terraform<br>- dependency-name: hashicorp/local<br>  dependency-version: 2.9.1<br>  dependency-type: direct:production<br>  update-type: version-update:semver-patch<br>  dependency-group: terraform<br>...<br><br>Signed-off-by: dependabot[bot] <support@github.com>
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#122 -->
 
 ## `v1.0.5` (2026-10-01)
 
