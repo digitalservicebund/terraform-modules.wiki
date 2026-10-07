@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_object_storage" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.0.7"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.0.8"
 
   # See inputs below for additional required parameters
 }
@@ -86,6 +86,12 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.8` (2026-10-07)
+
+- :twisted_rightwards_arrows:**[PR #128](https://github.com/digitalservicebund/terraform-modules/pull/128)** - Fix write-only policy
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#128 -->
 
 ## `v1.0.7` (2026-10-07)
 
