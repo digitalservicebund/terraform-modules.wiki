@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_object_storage" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.0.6"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.0.7"
 
   # See inputs below for additional required parameters
 }
@@ -54,6 +54,7 @@ No modules.
 | [aws_iam_policy_document.public_read](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
 | [aws_iam_policy_document.read_only](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
 | [aws_iam_policy_document.read_write](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
+| [aws_iam_policy_document.write_only](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
 | [stackit_objectstorage_credentials_group.existing_terraform_credentials_group](https://registry.terraform.io/providers/stackitcloud/stackit/latest/docs/data-sources/objectstorage_credentials_group) | data source |
 
 ## Inputs
@@ -85,6 +86,16 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.7` (2026-10-07)
+
+- :twisted_rightwards_arrows:**[PR #127](https://github.com/digitalservicebund/terraform-modules/pull/127)** - Add write-only bucket policy
+- Add write-only bucket policy<br><br>In neuris we need to create a bucket where a service is only allowed to write files but not read existing files. (It's a backup of files we get from our data-provider and are only allowed to access again in special situations; so our services should not have access to the files in normal operations)<br><br>RISDEV-12509
+- Fix accidentally deleted character
+- Fix placement of }
+- Change policy to Deny all except s3:PutObject
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#127 -->
 
 ## `v1.0.6` (2026-10-01)
 
