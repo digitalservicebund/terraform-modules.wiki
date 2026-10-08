@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_object_storage" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.0.8"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.0.9"
 
   # See inputs below for additional required parameters
 }
@@ -86,6 +86,13 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.9` (2026-10-08)
+
+- :twisted_rightwards_arrows:**[PR #129](https://github.com/digitalservicebund/terraform-modules/pull/129)** - Use only not_actions and remove actions from policy
+- Remove actions from policy<br><br>A not_actions list does not allow an actions list. It's, differently than how I understood the docs, not a restriction on the actions list but stands on it's own. And only either actions or not_actions can be used. So this means that this policy now denies all actions except the once in not_actions.
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#129 -->
 
 ## `v1.0.8` (2026-10-07)
 
