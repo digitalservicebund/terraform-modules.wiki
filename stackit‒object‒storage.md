@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_object_storage" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.0.9"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.0.10"
 
   # See inputs below for additional required parameters
 }
@@ -86,6 +86,13 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.10` (2026-10-16)
+
+- :twisted_rightwards_arrows:**[PR #132](https://github.com/digitalservicebund/terraform-modules/pull/132)** - feat(stackit-object-storage): Add s3:AbortMultipartUpload permission to write-only policy
+- Add s3:AbortMultipartUpload permission to write-only policy<br><br>Otherwise, multipart uploads could create partial content that can not be removed.
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#132 -->
 
 ## `v1.0.9` (2026-10-08)
 
