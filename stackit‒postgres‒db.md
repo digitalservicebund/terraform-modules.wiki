@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_postgres_db" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.0.2"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.0.3"
 
   # See inputs below for additional required parameters
 }
@@ -62,6 +62,7 @@ No modules.
 | <a name="input_disk_type"></a> [disk\_type](#input\_disk\_type) | Specifies the storage performance class. e.g. premium-perf6-stackit | `string` | `"premium-perf6-stackit"` | no |
 | <a name="input_engine_version"></a> [engine\_version](#input\_engine\_version) | Specifies the postgres version. | `string` | `"17"` | no |
 | <a name="input_external_secret_manifest"></a> [external\_secret\_manifest](#input\_external\_secret\_manifest) | Path where the external secret manifest will be stored at | `string` | `null` | no |
+| <a name="input_external_secret_store_name"></a> [external\_secret\_store\_name](#input\_external\_secret\_store\_name) | Name of the Kubernetes SecretStore referenced by the generated ExternalSecret. | `string` | `"secret-store"` | no |
 | <a name="input_flavor_id"></a> [flavor\_id](#input\_flavor\_id) | Postgres Flex flavor ID. Format: '<cpu>.<ram>' for 1 replica, '<cpu>.<ram>-replica' for 3 replicas. Examples: "2.4", "2.4-replica", "4.16", "4.16-replica". | `string` | n/a | yes |
 | <a name="input_kubernetes_namespace"></a> [kubernetes\_namespace](#input\_kubernetes\_namespace) | Kubernetes namespace where the External Secret manifest will be applied. | `string` | `null` | no |
 | <a name="input_manage_user_password"></a> [manage\_user\_password](#input\_manage\_user\_password) | Set true to add the user password into the STACKIT Secrets Manager. | `bool` | `true` | no |
@@ -83,6 +84,13 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.0.3` (2026-10-16)
+
+- :twisted_rightwards_arrows:**[PR #131](https://github.com/digitalservicebund/terraform-modules/pull/131)** - fix(postgres): make secret-store name adjustable
+- fix(postgres): make secret-store name adjustable<br><br>PL-331
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#131 -->
 
 ## `v2.0.2` (2026-10-01)
 
