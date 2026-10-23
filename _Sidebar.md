@@ -29,11 +29,11 @@
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#attributes">Attributes</a></li>
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#changelog">Changelog</a>
           <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v1011-2026-10-23">v1.0.11 (2026-10-23)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v1010-2026-10-16">v1.0.10 (2026-10-16)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v109-2026-10-08">v1.0.9 (2026-10-08)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v108-2026-10-07">v1.0.8 (2026-10-07)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v107-2026-10-07">v1.0.7 (2026-10-07)</a></li>
-               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v106-2026-10-01">v1.0.6 (2026-10-01)</a></li>
           </ul>
         </li>
       </ul>
@@ -47,11 +47,11 @@
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#attributes">Attributes</a></li>
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#changelog">Changelog</a>
           <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v204-2026-10-23">v2.0.4 (2026-10-23)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v203-2026-10-16">v2.0.3 (2026-10-16)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v202-2026-10-01">v2.0.2 (2026-10-01)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v201-2026-10-01">v2.0.1 (2026-10-01)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v200-2026-09-02">v2.0.0 (2026-09-02)</a></li>
-               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v102-2026-08-25">v1.0.2 (2026-08-25)</a></li>
           </ul>
         </li>
       </ul>
@@ -65,6 +65,7 @@
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager#attributes">Attributes</a></li>
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager#changelog">Changelog</a>
           <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager#v104-2026-10-23">v1.0.4 (2026-10-23)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager#v103-2026-10-01">v1.0.3 (2026-10-01)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager#v102-2026-08-25">v1.0.2 (2026-08-25)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager#v101-2026-08-25">v1.0.1 (2026-08-25)</a></li>
