@@ -11,7 +11,7 @@ providing an overview of their functionality and the latest versions.
 | [stackit-object-storage](/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage) | v1.0.10 |
 | [stackit-postgres-db](/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db) | v2.0.3 |
 | [stackit-secrets-manager](/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager) | v1.0.3 |
-| [stackit-state-bucket](/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket) | v1.0.8 |
+| [stackit-state-bucket](/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket) | v1.0.9 |
 
 ## How to Use
 
