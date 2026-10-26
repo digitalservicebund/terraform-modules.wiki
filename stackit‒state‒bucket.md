@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_state_bucket" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-state-bucket/v1.0.11"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-state-bucket/v1.0.12"
 
   # See inputs below for additional required parameters
 }
@@ -32,7 +32,7 @@ module "stackit_state_bucket" {
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_object_storage"></a> [object\_storage](#module\_object\_storage) | github.com/digitalservicebund/terraform-modules | stackit-object-storage/v1.0.6 |
+| <a name="module_object_storage"></a> [object\_storage](#module\_object\_storage) | github.com/digitalservicebund/terraform-modules | stackit-object-storage/v1.0.10 |
 
 ## Resources
 
@@ -67,6 +67,13 @@ module "stackit_state_bucket" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.12` (2026-10-26)
+
+- :twisted_rightwards_arrows:**[PR #138](https://github.com/digitalservicebund/terraform-modules/pull/138)** - chore(deps): bump object_storage::github::digitalservicebund/terraform-modules::stackit-object-storage/v1.0.6 in /stackit-state-bucket
+- chore(deps): bump object_storage::github::digitalservicebund/terraform-modules::stackit-object-storage/v1.0.6<br><br>Bumps [object_storage::terraform-modules](https://github.com/digitalservicebund/terraform-modules) in `/stackit-state-bucket` from 1.0.6 to 1.0.10.<br><br><br>Updates `object_storage::terraform-modules` from 1.0.6 to 1.0.10<br>- [Release notes](https://github.com/digitalservicebund/terraform-modules/releases)<br>- [Commits](https://github.com/digitalservicebund/terraform-modules/compare/stackit-object-storage/v1.0.6...stackit-object-storage/v1.0.10)<br><br>---<br>updated-dependencies:<br>- dependency-name: object_storage::github::digitalservicebund/terraform-modules::stackit-object-storage/v1.0.6<br>  dependency-version: 1.0.10<br>  dependency-type: direct:production<br>  update-type: version-update:semver-patch<br>  dependency-group: terraform<br>...<br><br>Signed-off-by: dependabot[bot] <support@github.com>
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#138 -->
 
 ## `v1.0.11` (2026-10-26)
 
