@@ -8,9 +8,9 @@ providing an overview of their functionality and the latest versions.
 | Module Name | Latest Version |
 | -- | -- |
 | [stackit-identity-federation](/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation) | v1.1.4 |
-| [stackit-object-storage](/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage) | v1.0.13 |
-| [stackit-postgres-db](/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db) | v2.0.5 |
-| [stackit-secrets-manager](/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager) | v1.0.5 |
+| [stackit-object-storage](/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage) | v1.0.14 |
+| [stackit-postgres-db](/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db) | v2.0.6 |
+| [stackit-secrets-manager](/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager) | v1.0.6 |
 | [stackit-state-bucket](/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket) | v1.0.12 |
 
 ## How to Use
