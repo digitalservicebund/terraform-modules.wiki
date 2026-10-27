@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_postgres_db" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.0.7"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.0.8"
 
   # See inputs below for additional required parameters
 }
@@ -84,6 +84,13 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.0.8` (2026-10-27)
+
+- :twisted_rightwards_arrows:**[PR #141](https://github.com/digitalservicebund/terraform-modules/pull/141)** - fix(stackit-postgres-db): reference correct variable in external secret precondition
+- fix(stackit-postgres-db): reference correct variable in external secret precondition<br><br>- Replace stale 'manifest_filename' with 'external_secret_manifest' in error message<br><br>- Add test for missing manifest path and namespace together<br><br>- Set kubernetes_namespace in external_secret_manifest_missing test to isolate the case<br><br>- Fix misleading assertion message and comment in tests
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#141 -->
 
 ## `v2.0.7` (2026-10-27)
 
