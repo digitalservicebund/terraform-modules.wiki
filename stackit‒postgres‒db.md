@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_postgres_db" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.0.6"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.0.7"
 
   # See inputs below for additional required parameters
 }
@@ -17,7 +17,7 @@ module "stackit_postgres_db" {
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >1.10.0 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >=1.12.0 |
 | <a name="requirement_local"></a> [local](#requirement\_local) | >=2.6.1 |
 | <a name="requirement_stackit"></a> [stackit](#requirement\_stackit) | >=0.105.0 |
 | <a name="requirement_vault"></a> [vault](#requirement\_vault) | >=5.3.0 |
@@ -84,6 +84,12 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.0.7` (2026-10-27)
+
+- :twisted_rightwards_arrows:**[PR #140](https://github.com/digitalservicebund/terraform-modules/pull/140)** - Bug(stackit-postgres-db): Terraform v1.12.0 is the min required version
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#140 -->
 
 ## `v2.0.6` (2026-10-26)
 
