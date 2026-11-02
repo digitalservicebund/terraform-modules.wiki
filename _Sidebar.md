@@ -83,11 +83,11 @@
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#attributes">Attributes</a></li>
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#changelog">Changelog</a>
           <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v1013-2026-11-02">v1.0.13 (2026-11-02)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v1012-2026-10-26">v1.0.12 (2026-10-26)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v1011-2026-10-26">v1.0.11 (2026-10-26)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v1010-2026-10-26">v1.0.10 (2026-10-26)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v109-2026-10-23">v1.0.9 (2026-10-23)</a></li>
-               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v108-2026-10-23">v1.0.8 (2026-10-23)</a></li>
           </ul>
         </li>
       </ul>
