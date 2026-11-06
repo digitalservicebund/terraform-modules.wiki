@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_postgres_db" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.0.9"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -79,11 +79,22 @@ No modules.
 |------|-------------|
 | <a name="output_address"></a> [address](#output\_address) | Database host address |
 | <a name="output_credentials"></a> [credentials](#output\_credentials) | Map of user keys to passwords. Empty if managed in Secrets Manager. |
+| <a name="output_instance_id"></a> [instance\_id](#output\_instance\_id) | Postgres Flex instance ID |
+| <a name="output_project_id"></a> [project\_id](#output\_project\_id) | STACKIT project ID of the Postgres Flex instance |
+| <a name="output_secret_manager_mount"></a> [secret\_manager\_mount](#output\_secret\_manager\_mount) | Secrets Manager mount holding the user credentials. Null if manage\_user\_password is false. |
 | <a name="output_secret_manager_secret_names"></a> [secret\_manager\_secret\_names](#output\_secret\_manager\_secret\_names) | List of secret paths created in STACKIT Secrets Manager |
+| <a name="output_users"></a> [users](#output\_users) | Map of username to its Postgres Flex user\_id and Secrets Manager secret\_path (null if manage\_user\_password is false). |
 
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.1.0` (2026-11-06)
+
+- :twisted_rightwards_arrows:**[PR #145](https://github.com/digitalservicebund/terraform-modules/pull/145)** - feat(stackit-postgres-db): Add more outputs
+- feat(stackit-postgres-db): add project_id, instance_id, secret_manager_mount and users outputs<br><br>Expose instance and per-user details (user_id, secret_path) so consumers like password rotation scripts no longer need to parse the terraform state.
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#145 -->
 
 ## `v2.0.9` (2026-11-02)
 
