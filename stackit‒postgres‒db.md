@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_postgres_db" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.1.0"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.1.1"
 
   # See inputs below for additional required parameters
 }
@@ -88,6 +88,13 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.1.1` (2026-11-11)
+
+- :twisted_rightwards_arrows:**[PR #146](https://github.com/digitalservicebund/terraform-modules/pull/146)** - fix(formatting): update stackit postgres to generate manifest that is not butchered by prettier PL-401
+- Merge branch 'main' into prettier_butcher
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#146 -->
 
 ## `v2.1.0` (2026-11-06)
 
