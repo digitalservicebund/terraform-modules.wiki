@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_state_bucket" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-state-bucket/v1.1.0"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-state-bucket/v1.1.1"
 
   # See inputs below for additional required parameters
 }
@@ -68,6 +68,13 @@ module "stackit_state_bucket" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.1` (2026-11-17)
+
+- :twisted_rightwards_arrows:**[PR #149](https://github.com/digitalservicebund/terraform-modules/pull/149)** - fix(state-bucket): remove unused password_version trigger from resource
+- fix(state-bucket): update triggers to use password_version for conditional execution
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#149 -->
 
 ## `v1.1.0` (2026-11-06)
 
