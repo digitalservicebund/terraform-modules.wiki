@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_secrets_manager" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-secrets-manager/v1.0.7"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-secrets-manager/v1.0.9"
 
   # See inputs below for additional required parameters
 }
@@ -17,7 +17,7 @@ module "stackit_secrets_manager" {
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >1.10.0 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.12.0 |
 | <a name="requirement_stackit"></a> [stackit](#requirement\_stackit) | >=0.65.0 |
 | <a name="requirement_vault"></a> [vault](#requirement\_vault) | >=5.3.0 |
 
@@ -65,6 +65,18 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.9` (2026-11-19)
+
+- :twisted_rightwards_arrows:**[PR #151](https://github.com/digitalservicebund/terraform-modules/pull/151)** - chore(terraform): bump terraform version to 1.12.0
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#151 -->
+
+## `v1.0.8` (2026-11-19)
+
+- :twisted_rightwards_arrows:**[PR #150](https://github.com/digitalservicebund/terraform-modules/pull/150)** - ci: test modules against min required and latest terraform version, remove .terraform-version files PL-385
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#150 -->
 
 ## `v1.0.7` (2026-11-02)
 

@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_postgres_db" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.1.1"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-postgres-db/v2.1.2"
 
   # See inputs below for additional required parameters
 }
@@ -88,6 +88,12 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.1.2` (2026-11-19)
+
+- :twisted_rightwards_arrows:**[PR #150](https://github.com/digitalservicebund/terraform-modules/pull/150)** - ci: test modules against min required and latest terraform version, remove .terraform-version files PL-385
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#150 -->
 
 ## `v2.1.1` (2026-11-11)
 
