@@ -7,11 +7,11 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [stackit-identity-federation](/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation) | v1.1.7 |
-| [stackit-object-storage](/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage) | v1.1.2 |
-| [stackit-postgres-db](/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db) | v2.1.2 |
-| [stackit-secrets-manager](/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager) | v1.0.9 |
-| [stackit-state-bucket](/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket) | v1.1.3 |
+| [stackit-identity-federation](/digitalservicebund/terraform-modules/wiki/stackit‒identity‒federation) | v1.1.8 |
+| [stackit-object-storage](/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage) | v1.1.3 |
+| [stackit-postgres-db](/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db) | v2.1.3 |
+| [stackit-secrets-manager](/digitalservicebund/terraform-modules/wiki/stackit‒secrets‒manager) | v1.0.10 |
+| [stackit-state-bucket](/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket) | v1.1.4 |
 
 ## How to Use
 
