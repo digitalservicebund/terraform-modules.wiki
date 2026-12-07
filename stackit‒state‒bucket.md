@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_state_bucket" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-state-bucket/v1.1.4"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-state-bucket/v1.1.5"
 
   # See inputs below for additional required parameters
 }
@@ -68,6 +68,13 @@ module "stackit_state_bucket" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.5` (2026-12-07)
+
+- :twisted_rightwards_arrows:**[PR #148](https://github.com/digitalservicebund/terraform-modules/pull/148)** - chore(deps): bump hashicorp/aws in /stackit-object-storage
+- chore(deps): bump hashicorp/aws in /stackit-object-storage<br><br>Bumps [hashicorp/aws](https://github.com/hashicorp/terraform-provider-aws) in `/stackit-object-storage` from 6.71.0 to 6.72.0.<br><br><br>Updates `hashicorp/aws` from 6.71.0 to 6.72.0<br>- [Release notes](https://github.com/hashicorp/terraform-provider-aws/releases)<br>- [Changelog](https://github.com/hashicorp/terraform-provider-aws/blob/main/CHANGELOG.md)<br>- [Commits](https://github.com/hashicorp/terraform-provider-aws/compare/v6.71.0...v6.72.0)<br><br>Updates `hashicorp/aws` from 6.71.0 to 6.72.0<br>- [Release notes](https://github.com/hashicorp/terraform-provider-aws/releases)<br>- [Changelog](https://github.com/hashicorp/terraform-provider-aws/blob/main/CHANGELOG.md)<br>- [Commits](https://github.com/hashicorp/terraform-provider-aws/compare/v6.71.0...v6.72.0)<br><br>---<br>updated-dependencies:<br>- dependency-name: hashicorp/aws<br>  dependency-version: 6.72.0<br>  dependency-type: direct:production<br>  update-type: version-update:semver-minor<br>  dependency-group: terraform<br>- dependency-name: hashicorp/aws<br>  dependency-version: 6.72.0<br>  dependency-type: direct:production<br>  update-type: version-update:semver-minor<br>  dependency-group: terraform<br>...<br><br>Signed-off-by: dependabot[bot] <support@github.com>
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#148 -->
 
 ## `v1.1.4` (2026-12-07)
 

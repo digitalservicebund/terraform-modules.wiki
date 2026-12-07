@@ -29,11 +29,11 @@
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#attributes">Attributes</a></li>
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#changelog">Changelog</a>
           <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v114-2026-12-07">v1.1.4 (2026-12-07)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v113-2026-12-07">v1.1.3 (2026-12-07)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v112-2026-11-19">v1.1.2 (2026-11-19)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v111-2026-11-19">v1.1.1 (2026-11-19)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v110-2026-11-06">v1.1.0 (2026-11-06)</a></li>
-               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒object‒storage#v1016-2026-11-02">v1.0.16 (2026-11-02)</a></li>
           </ul>
         </li>
       </ul>
@@ -83,11 +83,11 @@
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#attributes">Attributes</a></li>
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#changelog">Changelog</a>
           <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v115-2026-12-07">v1.1.5 (2026-12-07)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v114-2026-12-07">v1.1.4 (2026-12-07)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v113-2026-11-19">v1.1.3 (2026-11-19)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v112-2026-11-19">v1.1.2 (2026-11-19)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v111-2026-11-17">v1.1.1 (2026-11-17)</a></li>
-               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒state‒bucket#v110-2026-11-06">v1.1.0 (2026-11-06)</a></li>
           </ul>
         </li>
       </ul>
