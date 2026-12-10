@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stackit_object_storage" {
-  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.1.4"
+  source = "git::https://github.com/digitalservicebund/terraform-modules.git?ref=stackit-object-storage/v1.1.5"
 
   # See inputs below for additional required parameters
 }
@@ -87,6 +87,13 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.5` (2026-12-10)
+
+- :twisted_rightwards_arrows:**[PR #156](https://github.com/digitalservicebund/terraform-modules/pull/156)** - feat(devguard): add DevGuard workflow configuration for IaC, SAST, and secret scanning PL-343
+- chore(pipeline): update action comments to clarify actions.lock handling and add Checkov configuration
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:digitalservicebund/terraform-modules#156 -->
 
 ## `v1.1.4` (2026-12-07)
 
