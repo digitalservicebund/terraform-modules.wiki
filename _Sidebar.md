@@ -47,11 +47,11 @@
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#attributes">Attributes</a></li>
         <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#changelog">Changelog</a>
           <ul>
+               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v220-2026-12-17">v2.2.0 (2026-12-17)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v213-2026-12-07">v2.1.3 (2026-12-07)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v212-2026-11-19">v2.1.2 (2026-11-19)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v211-2026-11-11">v2.1.1 (2026-11-11)</a></li>
                <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v210-2026-11-06">v2.1.0 (2026-11-06)</a></li>
-               <li><a href="/digitalservicebund/terraform-modules/wiki/stackit‒postgres‒db#v209-2026-11-02">v2.0.9 (2026-11-02)</a></li>
           </ul>
         </li>
       </ul>
